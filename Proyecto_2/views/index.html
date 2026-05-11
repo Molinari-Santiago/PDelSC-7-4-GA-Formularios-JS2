@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filtrado de números</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body class="modo-dia">
+
+  <main class="contenedor">
+
+    <section class="tarjeta principal">
+      <div class="encabezado">
+        <div>
+          <h1>Filtrado de números desde TXT</h1>
+          <p>Subí un archivo TXT y se filtrarán los números que empiezan y terminan con el mismo número.</p>
+        </div>
+
+        <button id="btnTema" class="btn-tema">Modo noche</button>
+      </div>
+
+      <form id="formArchivo" class="formulario" enctype="multipart/form-data">
+        <label for="archivoTxt">Seleccionar archivo TXT</label>
+
+        <input 
+          type="file" 
+          id="archivoTxt" 
+          name="archivoTxt" 
+          accept=".txt"
+        >
+
+        <div class="botones">
+          <button type="submit" class="btn primario">Procesar archivo</button>
+          <button type="button" id="btnLimpiar" class="btn peligro">Limpiar</button>
+        </div>
+      </form>
+
+      <div id="mensaje" class="mensaje"></div>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Resumen</h2>
+
+      <div class="estadisticas">
+        <article>
+          <span id="totalNumeros">0</span>
+          <p>Total de números</p>
+        </article>
+
+        <article>
+          <span id="cantidadUtiles">0</span>
+          <p>Números útiles</p>
+        </article>
+
+        <article>
+          <span id="cantidadNoUtiles">0</span>
+          <p>Números no útiles</p>
+        </article>
+
+        <article>
+          <span id="porcentajeUtiles">0%</span>
+          <p>Porcentaje útil</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Números útiles ordenados</h2>
+      <p class="ayuda">Ejemplo: 525 sirve porque empieza con 5 y termina con 5.</p>
+
+      <ul id="listaUtiles" class="lista"></ul>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Archivo generado</h2>
+      <p id="textoArchivo">Todavía no se generó ningún archivo.</p>
+
+      <a id="linkDescarga" class="btn secundario oculto" href="#">
+        Descargar resultado TXT
+      </a>
+    </section>
+
+  </main>
+
+  <script src="/scripts/main.js"></script>
+</body>
+</html>

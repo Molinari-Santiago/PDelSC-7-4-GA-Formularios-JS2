@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carga de números</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body class="modo-dia">
+
+  <main class="contenedor">
+
+    <section class="tarjeta principal">
+      <div class="encabezado">
+        <div>
+          <h1>Carga de números</h1>
+          <p>Ingresá al menos 10 números y como máximo 20. Al finalizar se guardará un archivo TXT.</p>
+        </div>
+
+        <button id="btnTema" class="btn-tema">Modo noche</button>
+      </div>
+
+      <div class="formulario">
+        <label for="numeroInput">Número</label>
+        <input type="number" id="numeroInput" placeholder="Ejemplo: 25">
+
+        <div class="botones">
+          <button id="btnAgregar" class="btn primario">Agregar número</button>
+          <button id="btnFinalizar" class="btn secundario" disabled>Finalizar y guardar TXT</button>
+          <button id="btnLimpiar" class="btn peligro">Limpiar</button>
+        </div>
+      </div>
+
+      <div id="mensaje" class="mensaje"></div>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Números cargados</h2>
+
+      <p class="contador">
+        Cantidad cargada: <strong id="contadorNumeros">0</strong> / 20
+      </p>
+
+      <p class="ayuda">Podes hacer doble click sobre un número para eliminarlo.</p>
+
+      <ul id="listaNumeros" class="lista"></ul>
+    </section>
+
+    <section class="tarjeta info">
+      <h2>Eventos utilizados</h2>
+
+      <div class="grid-info">
+        <article>
+          <h3>Click</h3>
+          <p>Se usa para agregar números, limpiar, guardar el TXT y cambiar el tema.</p>
+        </article>
+
+        <article>
+          <h3>Hover</h3>
+          <p>Se usa en CSS cuando el usuario pasa el mouse sobre botones o tarjetas.</p>
+        </article>
+
+        <article>
+          <h3>Double click</h3>
+          <p>Se usa para eliminar un número cargado haciendo doble click sobre él.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="/scripts/main.js"></script>
+</body>
+</html>
